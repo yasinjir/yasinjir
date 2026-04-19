@@ -26,6 +26,18 @@ You'll find projects, documents, and tools that reflect how I approach product m
 - user-centered
 - execution-oriented
 
+## Current Focus 🧠
+
+I'm building **SignalForge** — a product operations platform that helps teams move from feedback to structured insights, standardized PRDs, and execution-ready tasks.
+
+## Current Live Module
+
+### SignalForge Insights
+The first product concept in the SignalForge workflow.
+
+- Live demo: [View site](https://yasinjir.github.io/pm-feedback-analyzer-site/)
+- Repository: [pm-feedback-analyzer](https://github.com/yasinjir/pm-feedback-analyzer)
+
 <!--
 ## Connect
 - LinkedIn: [Your LinkedIn URL]
